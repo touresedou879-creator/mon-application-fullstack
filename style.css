@@ -1,0 +1,136 @@
+/* 1. Réglages généraux de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1f5f9; /* Gris très doux reposant pour les yeux */
+    color: #1e293b;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centre toute l'application au milieu de l'écran */
+}
+
+/* 2. L'en-tête */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #0f172a;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #64748b;
+    margin-top: 0;
+}
+
+/* 3. La carte principale (le formulaire) */
+main {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px; /* Coins arrondis modernes */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Ombre légère pour donner du relief */
+    width: 100%;
+    max-width: 500px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #334155;
+}
+
+/* 4. Les champs d'écriture */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box; /* Empêche le champ de dépasser de la boîte */
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #2563eb; /* Bordure bleue quand on clique dedans */
+}
+
+/* 5. Le bouton d'action */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #1d4ed8; /* Devient plus foncé au passage de la souris */
+}
+
+/* 6. Le pied de page */
+footer {
+    margin-top: 30px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+/* 7. Liste des notes affichées */
+#notes-container {
+    margin-top: 30px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+}
+
+.note-card {
+    background-color: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.note-card h3 {
+    margin: 0 0 8px 0;
+    color: #0f172a;
+}
+
+.note-card p {
+    margin: 0 0 12px 0;
+    color: #475569;
+    white-space: pre-wrap; /* Garde les sauts de ligne de ton texte */
+}
+
+.delete-btn {
+    background-color: #ef4444;
+    padding: 6px 12px;
+    font-size: 13px;
+    width: auto;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+}
+/* 8. Boutons d'action sur chaque carte */
+.card-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.edit-btn {
+    background-color: #f59e0b; /* Couleur ambre */
+    padding: 6px 12px;
+    font-size: 13px;
+    width: auto;
+}
+
+.edit-btn:hover {
+    background-color: #d97706;
+}

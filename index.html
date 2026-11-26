@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Application Web Sécurisée</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bienvenue dans mon Application</h1>
+        <p>Espace personnel sécurisé - Architecture Full-Stack</p>
+    </header>
+
+    <main>
+        <!-- ÉCRAN 1 : CONNEXION / INSCRIPTION -->
+        <section id="auth-section">
+            <h2>Connexion à votre espace</h2>
+            <form id="auth-form">
+                <input type="text" id="username" placeholder="Nom d'utilisateur" required>
+                <br><br>
+                <input type="password" id="password" placeholder="Mot de passe" required>
+                <br><br>
+                <button type="submit" id="login-btn">Se connecter</button>
+                <br><br>
+                <button type="button" id="register-btn" style="background-color: #475569;">Créer un compte</button>
+            </form>
+            <p id="auth-message" style="color: #2563eb; font-weight: bold; margin-top: 15px;"></p>
+        </section>
+
+        <!-- ÉCRAN 2 : L'APPLICATION (Cachée tant qu'on n'est pas connecté) -->
+        <div id="app-section" style="display: none;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <span id="welcome-user" style="font-weight: bold; color: #2563eb;"></span>
+                <button id="logout-btn" class="delete-btn">Déconnexion</button>
+            </div>
+
+            <section>
+                <h2>Ajouter une nouvelle note</h2>
+                <form id="note-form">
+                    <input type="text" id="note-title" placeholder="Titre de votre texte..." required>
+                    <br><br>
+                    <textarea id="note-content" rows="4" cols="40" placeholder="Écrivez votre contenu ici..." required></textarea>
+                    <br><br>
+                    <button type="submit">Enregistrer</button>
+                </form>
+            </section>
+
+            <section id="notes-container">
+                <h2>Mes Notes</h2>
+                <div id="notes-list"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>Développé en Full-Stack - 2026</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
