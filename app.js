@@ -1,5 +1,4 @@
-const BASE_URL = 'http://localhost:3000/api';
-
+const BASE_URL = 'https://mon-application-fullstack.onrender.com/api';
 const authSection = document.getElementById('auth-section');
 const appSection = document.getElementById('app-section');
 const authForm = document.getElementById('auth-form');
