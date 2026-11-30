@@ -64,9 +64,9 @@ authForm.addEventListener('submit', async function(event) {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
-                username: usernameInput.value,
-                password: passwordInput.value
-            })
+    username: usernameInput.value,
+    password: passwordInput.value
+})
         });
         const data = await reponse.json();
 
