@@ -47,8 +47,8 @@ app.post('/api/login', (req, res) => {
     const user = db.prepare('SELECT * FROM users WHERE username = ?').get(username);
 
     if (!user || !bcrypt.compareSync(password, user.password)) {
-    return res.status(401).json({ message: 'Identifiant ou mot de passe incorrect.' });
-}
+        return res.status(401).json({ message: 'Identifiant ou mot de passe incorrect.' });
+    }
 
     const token = jwt.sign({ id: user.id, username: user.username }, SECRET_JWT, { expiresIn: '24h' });
     res.json({ token, username: user.username });
